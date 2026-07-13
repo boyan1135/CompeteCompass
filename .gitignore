@@ -1,0 +1,45 @@
+# Generated outputs and reports
+outputs/
+competitor-monitor/storage/inbox/
+competitor-monitor/storage/raw/
+competitor-monitor/storage/quarantine/
+competitor-monitor/storage/reports/
+competitor-monitor/storage/exports/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# Node and frontend builds
+node_modules/
+dist/
+build/
+coverage/
+
+# Local databases, logs, and temporary files
+*.db
+*.sqlite
+*.sqlite3
+*.log
+tmp/
+temp/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

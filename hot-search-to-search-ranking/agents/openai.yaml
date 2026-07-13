@@ -1,0 +1,4 @@
+interface:
+  display_name: "京东-热搜词榜明细"
+  short_description: "将热搜榜搜索词明细自动转换为标准搜索排行Excel文件"
+  default_prompt: "Use $hot-search-to-search-ranking to convert this 热搜榜搜索词明细 workbook into the standard 搜索排行 Excel format."
